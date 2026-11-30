@@ -93,7 +93,7 @@ Adding "use only this text" stops ChatGPT from filling gaps with outside knowled
 
 *Checked November 2026. AI assistants change often, so results can vary by plan and video.*
 
-The pattern is the same everywhere: links give you a summary at best; a pasted transcript gives the assistant the actual words. Step-by-step guides: [Claude](/youtube-transcript-with-claude), [Gemini](/youtube-transcript-with-gemini) and [Copilot](/youtube-transcript-with-copilot).
+The pattern is the same everywhere: links give you a summary at best; a pasted transcript gives the assistant the actual words. Step-by-step guides: [Claude](/youtube-transcript-with-claude), [Gemini](/youtube-transcript-with-gemini) and [Copilot](/youtube-transcript-with-copilot). Prefer asking while you watch? The [ChatGPT Chrome extension](/youtube-transcript-with-chatgpt-chrome-extension) can summarize a YouTube video you have open, using its captions.
 
 ## What if the video has no captions?
 
