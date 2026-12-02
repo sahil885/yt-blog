@@ -52,6 +52,8 @@ For most videos, this is the fastest approach.
 
 This works well for standard-length videos (under about 90 minutes) with reliable auto-captions. Gemini's results are typically detailed and accurate for clear audio.
 
+Watching in Chrome on a computer? You can also ask Gemini about the open video without leaving the page. See our guide to [Gemini in Chrome for YouTube](/youtube-transcript-with-gemini-in-chrome).
+
 <div class="cta-box">
   <strong>Need the raw transcript text?</strong> Get it free in seconds at YTTranscript.app — paste any YouTube URL, copy the full text. <a href="https://yttranscript.app">→ Try YTTranscript.app</a>
 </div>
