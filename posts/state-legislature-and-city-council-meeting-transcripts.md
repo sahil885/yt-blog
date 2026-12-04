@@ -66,6 +66,8 @@ If you're building an archive (every planning commission meeting this year, say)
 
 Auto-captions struggle with names, acronyms and crosstalk at the dais. Treat the transcript as a **working copy**: verify any quote against the video at its timestamp before it goes in a newsletter or a story, and cite the minutes or journal for official actions. The same advice applies to federal hearings; see our [congressional hearing transcript guide](/congressional-hearing-transcript).
 
+Following your local schools instead? The same steps work for [school board meeting transcripts](/school-board-meeting-transcript).
+
 Outside the US the approach is the same. UK, Canadian and Australian councils widely webcast meetings, and many post them to YouTube.
 
 ## Need more than free?

@@ -1,6 +1,6 @@
 ---
 title: "YouTube Transcript to Anki Flashcards: Free Study Workflow"
-description: "Turn any YouTube video into Anki flashcards for free. Grab the transcript, let AI write the cards, and import them — no extension needed."
+description: "Turn a YouTube lecture into Anki flashcards: copy the transcript, have AI write the cards, import the file. Every method and its cost compared (December 2026)."
 date: "2026-06-03"
 author: "YTTranscript Team"
 category: "Use Cases"
@@ -10,90 +10,108 @@ keywords:
   - youtube to anki
   - youtube video to flashcards
   - anki flashcards from youtube
-  - study flashcards from youtube transcript
+  - notebooklm flashcards to anki
   - youtube transcript for students
 faqItems:
   - question: "Can I turn a YouTube video into Anki flashcards for free?"
-    answer: "Yes. Grab the transcript free at YTTranscript.app, paste it into a free AI assistant like ChatGPT or Claude with a flashcard prompt, then import the result into Anki. Every step is free; copying the transcript needs a free YTTranscript account."
-  - question: "Do I need a browser extension to do this?"
-    answer: "No. YTTranscript works in any browser with no extension; copying the text needs a free account. You only need the video URL."
-  - question: "What format should the AI export flashcards in?"
-    answer: "Ask the AI for question-and-answer pairs separated by a tab or semicolon, one per line. Anki imports that directly as a plain-text file with a chosen field separator."
-  - question: "How long can the video be?"
-    answer: "There is no length limit on the transcript itself. For very long videos, paste the transcript in sections so the AI can generate accurate cards for each part."
-  - question: "Will the flashcards be accurate?"
-    answer: "Because the cards are generated from the actual transcript rather than guessed, they stay close to the source. Always skim the deck before studying to catch any AI rewording."
+    answer: "Yes. Copy the video's transcript from YTTranscript (1 free a day, 2 with a free account, which you need to copy), paste it into a free AI assistant like ChatGPT or Claude with a flashcard prompt, save the output as a text file and import it into Anki. Anki's desktop app and AnkiDroid are free."
+  - question: "How do I import AI-made flashcards into Anki?"
+    answer: "Save the cards as a .txt file with one card per line and the front and back separated by a semicolon or tab. In Anki on your computer, choose File > Import, pick the file, check that Anki detected the separator, map the fields to Front and Back, choose a deck and import."
+  - question: "Can NotebookLM make Anki flashcards from a YouTube video?"
+    answer: "NotebookLM can make flashcards from a public YouTube video's transcript, but the cards live in NotebookLM. To move them into Anki you need a third-party Chrome extension such as AnkiNLM, which adds a CSV export, or you can copy the transcript and use the text-file method instead."
+  - question: "Is Anki free on iPhone?"
+    answer: "No. Anki's desktop app, AnkiWeb and AnkiDroid for Android are free, but AnkiMobile for iPhone and iPad is a one-time $24.99 purchase on the App Store (verified December 2026). Decks you build on your computer sync to it through AnkiWeb."
+  - question: "How do I get a YouTube transcript without timestamps for flashcards?"
+    answer: "In YTTranscript, turn timestamps off, then copy the text or download it as TXT with a free account. Clean paragraphs give the AI less noise to work around; keep timestamps on if you want each card to point back to a moment in the video."
 ---
 
-Anki is the gold standard for spaced-repetition study, but building decks by hand is slow. The fastest way to fill a deck with high-quality cards in 2026 is to start from a **YouTube transcript** — the full text of a lecture, tutorial, or explainer — and let AI turn it into clean question-and-answer pairs. This guide shows the complete free workflow, start to finish.
+**To turn a YouTube video into Anki flashcards, copy the video's transcript, ask an AI assistant to write the cards as one `question;answer` line each, and import that text file into Anki.** [YTTranscript](https://yttranscript.app) gives you the full transcript in seconds, ChatGPT or Claude writes the cards, and Anki's File > Import does the rest. NotebookLM can also make flashcards from a YouTube video, but getting them into Anki takes a third-party extension.
 
-## Why Build Anki Cards From a Transcript?
+*Last updated: December 4, 2026. Anki, AnkiMobile and NotebookLM details verified December 2026.*
 
-A transcript gives the AI the exact words from the video, so the **flashcards from YouTube** content are grounded in real material instead of a model's best guess. That means fewer hallucinated facts and cards that match what you actually watched.
+This is the workflow for anyone who studies from YouTube lectures: med students working through Step 1 and Step 2 videos, law students reviewing bar-prep lectures, and college students turning a 90-minute class recording into a deck before finals.
 
-It is also far faster than manual entry. A 30-minute lecture can become 40 well-formed cards in under two minutes. And because you start from text, you can review and edit before anything reaches your deck — much better than passively rewatching the video.
+## Why build Anki cards from a transcript?
 
-The whole process is **free for a couple of videos a day with a free account, and no extension required**, when you use [YTTranscript](https://yttranscript.app) to pull the transcript.
+A transcript gives the AI the exact words from the video, so the cards are grounded in what the lecturer actually said instead of the model's best guess. That means fewer invented facts and cards that match what you watched.
 
-## Step 1: Get the YouTube Transcript
+It's also much faster than typing cards by hand, and because you start from text, you review and edit every card before it reaches your deck. That beats passively rewatching the video.
 
-Open [yttranscript.app](https://yttranscript.app), paste the video URL, and click Get Transcript Now. The full text appears in a few seconds. Click Copy to put the whole transcript on your clipboard.
+## Every way to get YouTube content into Anki
 
-If you want the cards tagged by moment in the video, grab a [transcript with timestamps](/youtube-transcript-with-timestamps) instead — handy for re-watching a specific section later.
+| Method | Cost | Account needed | How cards get into Anki | The catch |
+|---|---|---|---|---|
+| **YTTranscript + ChatGPT or Claude** | Free: 1 transcript a day, 2 with a free account; AI free tiers | Free YTTranscript account to copy | Text file import (semicolon or tab) | You check the AI's cards before studying |
+| **YouTube's Show transcript panel + AI** | Free | None for the transcript | Text file import | No download button; you copy by hand |
+| **NotebookLM flashcards** | Free plan with a daily limit | Google account | Third-party Chrome extension (such as AnkiNLM) exports CSV | Public YouTube videos only; cards live in NotebookLM |
+| **Typing cards by hand** | Free | None | Typed straight into Anki | Slow for a full lecture |
 
-## Step 2: Send the Transcript to AI With a Flashcard Prompt
-
-Paste the transcript into a free AI assistant. Both [ChatGPT](/youtube-transcript-for-chatgpt) and [Claude](/youtube-transcript-with-claude) handle this well. Use a prompt like:
-
-> "Turn the transcript below into Anki flashcards. Output one card per line as `question;answer`. Focus on key definitions, facts, and cause-effect relationships. Keep each answer under 20 words."
-
-The semicolon separator matters — Anki uses it to split the front and back of each card on import.
+*Verified December 2026.* On the Anki side, the desktop app, AnkiWeb and AnkiDroid for Android are free. AnkiMobile for iPhone and iPad is a one-time $24.99 purchase, and decks sync between devices through AnkiWeb.
 
 <div class="cta-box">
-  <strong>Try it free:</strong> Paste any YouTube URL and copy the full transcript in seconds — free account, no extension. <a href="https://yttranscript.app">→ Try YTTranscript.app</a>
+  <strong>Try it free:</strong> Paste any YouTube lecture link and copy the full transcript in seconds, ready for your flashcard prompt. Free account to copy; no extension. <a href="https://yttranscript.app">→ Try YTTranscript.app</a>
 </div>
 
-## Step 3: Save the Cards as a Text File
+## Step 1: Get the YouTube transcript
 
-Copy the AI's output into a plain `.txt` file. Each line should look like:
+Open [YTTranscript](https://yttranscript.app), paste the video URL and click **Get Transcript Now**. The full text appears in a few seconds. Sign in with a free account and click **Copy**.
+
+Turn timestamps off for cleaner input; see [YouTube transcript without timestamps](/youtube-transcript-without-timestamps). Keep [timestamps](/youtube-transcript-with-timestamps) on if you want each card to point back to its moment in the video.
+
+## Step 2: Ask the AI for cards in Anki's format
+
+Paste the transcript into [ChatGPT](/youtube-transcript-for-chatgpt) or [Claude](/youtube-transcript-with-claude) with a prompt like:
+
+> "Turn the transcript below into Anki flashcards. Output one card per line as `question;answer`, with no numbering and no blank lines. Focus on definitions, mechanisms, facts and cause-and-effect. Keep each answer under 20 words."
+
+For fill-in-the-blank cards, ask for cloze deletions instead: *"Write one sentence per line using Anki cloze syntax, like `The {{c1::mitochondria}} produce ATP`."*
+
+For a long lecture, paste it in sections and ask for cards per section. The cards come out sharper, and you can tell straight away if a section was skipped.
+
+## Step 3: Save the cards as a text file
+
+Copy the AI's output into a plain `.txt` file. Each line should look like this:
 
 ```
 What is spaced repetition?;A study method that increases the interval between reviews of material.
 ```
 
-## Step 4: Import Into Anki
+Anki usually detects the separator on its own. To force it, add `#separator:Semicolon` as the first line of the file. For cloze cards, add `#notetype:Cloze` as well.
 
-In Anki, choose File → Import, select your text file, set the field separator to **Semicolon**, map Field 1 to Front and Field 2 to Back, pick your deck, and click Import. Your cards are ready to study.
+## Step 4: Import into Anki
 
-## Tool Comparison
+In Anki on your computer, choose **File > Import** and select the file. Check that the separator and the preview look right, map Field 1 to **Front** and Field 2 to **Back** (or the Text field for cloze cards), choose your deck and click **Import**. The cards sync to your phone through AnkiWeb.
 
-| Feature | YTTranscript + AI | Dedicated "YouTube to Anki" apps |
-|---|---|---|
-| Account required | No to read; free account to copy/download | Usually yes |
-| Cost | Free | Free tier often capped at 3–5 min videos |
-| Video length limit | None | Common on free plans |
-| Control over card wording | Full (you edit the prompt) | Limited |
-| Extra software | None | Often a Chrome extension |
-| Export to Anki | Plain text import | Direct, but locked to the tool |
+## Tips for better cards
 
-The dedicated apps are convenient, but most cap free video length and give you little control over phrasing. Starting from a free transcript keeps you in charge of every card and works for videos of any length.
+- **Skim the deck before you study.** A quick review catches awkward AI wording and anything the lecturer said that the captions got wrong, which matters most for drug names and anatomical terms.
+- **Ask for fewer, better cards.** "The 25 most testable facts" beats 80 cards covering every aside.
+- **Tag by lecture.** Ask the AI to append a tag column, or add `#tags:` with the lecture name at the top of the file.
 
-## Tips for Better Cards
+Studying from YouTube more broadly? See our guide to [YouTube transcripts for students](/youtube-transcript-for-students).
 
-Break long videos into sections and prompt the AI per section for sharper cards. Ask for **cloze deletions** ("Generate cloze cards using `{{c1::...}}`") when you want fill-in-the-blank style. And always skim the finished deck — a 30-second review catches any awkward AI rewording before it becomes a habit.
+## Verdict
 
-Students using this method regularly can also explore our broader guide on [YouTube transcripts for students](/youtube-transcript-for-students).
+- **If you already use Anki,** use YTTranscript plus ChatGPT or Claude, because you control every card and the file imports straight into your existing decks.
+- **If you want flashcards without setting up Anki,** use NotebookLM, because it makes flashcards and quizzes inside the app; see [NotebookLM with YouTube transcripts](/youtube-transcript-for-notebooklm).
+- **If you only need cards from one short video,** YouTube's own Show transcript panel is free and good enough to copy from.
+- **If the lecture isn't on YouTube or has no captions,** transcribe the recording first; our roundup of the [best YouTube transcript tools for 2026](/best-youtube-transcript-tools-2026) covers the options.
 
 ## Frequently Asked Questions
 
-**Can I turn a YouTube video into Anki flashcards for free?** Yes. Grab the transcript free at YTTranscript.app, paste it into a free AI assistant like ChatGPT or Claude with a flashcard prompt, then import the result into Anki. Every step is free; copying the transcript needs a free YTTranscript account.
+**Can I turn a YouTube video into Anki flashcards for free?**
+Yes. Copy the video's transcript from YTTranscript (1 free a day, 2 with a free account, which you need to copy), paste it into a free AI assistant like ChatGPT or Claude with a flashcard prompt, save the output as a text file and import it into Anki. Anki's desktop app and AnkiDroid are free.
 
-**Do I need a browser extension to do this?** No. YTTranscript works in any browser with no extension; copying the text needs a free account. You only need the video URL.
+**How do I import AI-made flashcards into Anki?**
+Save the cards as a .txt file with one card per line and the front and back separated by a semicolon or tab. In Anki on your computer, choose File > Import, pick the file, check that Anki detected the separator, map the fields to Front and Back, choose a deck and import.
 
-**What format should the AI export flashcards in?** Ask the AI for question-and-answer pairs separated by a tab or semicolon, one per line. Anki imports that directly as a plain-text file with a chosen field separator.
+**Can NotebookLM make Anki flashcards from a YouTube video?**
+NotebookLM can make flashcards from a public YouTube video's transcript, but the cards live in NotebookLM. To move them into Anki you need a third-party Chrome extension such as AnkiNLM, which adds a CSV export, or you can copy the transcript and use the text-file method instead.
 
-**How long can the video be?** There is no length limit on the transcript itself. For very long videos, paste the transcript in sections so the AI can generate accurate cards for each part.
+**Is Anki free on iPhone?**
+No. Anki's desktop app, AnkiWeb and AnkiDroid for Android are free, but AnkiMobile for iPhone and iPad is a one-time $24.99 purchase on the App Store (verified December 2026). Decks you build on your computer sync to it through AnkiWeb.
 
-**Will the flashcards be accurate?** Because the cards are generated from the actual transcript rather than guessed, they stay close to the source. Always skim the deck before studying to catch any AI rewording.
+**How do I get a YouTube transcript without timestamps for flashcards?**
+In YTTranscript, turn timestamps off, then copy the text or download it as TXT with a free account. Clean paragraphs give the AI less noise to work around; keep timestamps on if you want each card to point back to a moment in the video.
 
-**Build your next Anki deck in minutes — [get any YouTube transcript free at YTTranscript.app](https://yttranscript.app), no extension needed.**
+**Build your next Anki deck in minutes: [get any YouTube transcript at YTTranscript.app →](https://yttranscript.app)**
