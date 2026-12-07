@@ -1,96 +1,124 @@
 ---
 title: "How to Get a YouTube Transcript Without Timestamps (Free)"
-description: "Need clean text with no timestamps? Here's how to get a YouTube transcript without timestamps — copy or download plain text in seconds, free to start."
+seoTitle: "Download a YouTube Transcript Without Timestamps (Free)"
+description: "How to download a YouTube transcript without timestamps as TXT, DOCX or PDF, hide them in YouTube's panel, or strip them in Word or Google Docs. Dec 2026."
 date: "2026-06-24"
 author: "YTTranscript Team"
 category: "How-To"
-readingTime: "5 min read"
+readingTime: "6 min read"
 keywords:
-  - youtube transcript without timestamps
-  - youtube to text without timestamps
-  - remove timestamps from youtube transcript
-  - clean youtube transcript
   - download youtube transcript without timestamp
+  - youtube transcript without timestamps
+  - remove timestamps from youtube transcript
+  - youtube to text without timestamps
+  - free youtube transcriber
+  - transcribe youtube video to text free
 faqItems:
-  - question: "How do I get a YouTube transcript without timestamps?"
-    answer: "Use YTTranscript to pull the transcript, then copy or download the plain-text version — it gives you clean paragraphs with no timestamps. If a transcript already has timestamps, you can strip them with a quick find-and-replace or by pasting into an AI tool."
-  - question: "Why does the YouTube transcript panel show timestamps?"
-    answer: "YouTube's built-in transcript panel attaches a timestamp to every line so you can jump to that moment. That's useful for navigation but messy when you want readable text, which is why a dedicated tool that outputs clean prose is easier to work with."
-  - question: "Can I remove timestamps from a transcript I already have?"
-    answer: "Yes. Paste it into ChatGPT or Claude and ask it to remove the timestamps, or use find-and-replace with a simple pattern in any text editor. Both take under a minute."
-  - question: "Is getting a clean transcript free?"
-    answer: "Yes. YTTranscript's free tier needs no extension and covers 1 transcript a day without an account (2 with a free account). With a free account you can copy the timestamp-free text or download it as TXT, DOCX, or PDF."
-  - question: "Do I need timestamps for ChatGPT or a blog post?"
-    answer: "No. For summaries, blog drafts, and quoting, clean text without timestamps is better — timestamps just add noise. Keep timestamps only when you need to reference exact moments in the video."
+  - question: "How do I download a YouTube transcript without timestamps?"
+    answer: "Paste the video link into YTTranscript.app, switch timestamps off, sign in with a free account and download the clean text as TXT, DOCX or PDF. The free tier covers 1 transcript a day without an account and 2 a day with a free account. YouTube's own transcript panel can hide timestamps on desktop, but it has no download button."
+  - question: "Can I copy a YouTube transcript without timestamps from YouTube itself?"
+    answer: "Yes, on a computer. Open the video in a browser, click Show transcript under the description, open the three-dot menu at the top of the transcript panel and choose Toggle timestamps, then drag to select the text and copy it. The text comes out as short caption lines, and the YouTube phone app has no copy-all button."
+  - question: "What's the best free YouTube transcriber for clean text without timestamps?"
+    answer: "For a video with captions, a caption-based tool such as YTTranscript, because it returns the whole transcript in seconds with a timestamps on/off switch and TXT, DOCX and PDF downloads (1 free a day, 2 with a free account). For a single short passage, YouTube's desktop transcript panel with Toggle timestamps is free and needs no account."
+  - question: "How do I remove timestamps from a YouTube transcript in Word or Google Docs?"
+    answer: "In Word, open Find and Replace, click More, tick Use wildcards, search for [0-9]{1,2}:[0-9]{2}:[0-9]{2} and replace with nothing, then repeat with [0-9]{1,2}:[0-9]{2}. In Google Docs, open Edit > Find and replace, tick Match using regular expressions, search for \\d{1,2}:\\d{2}(:\\d{2})? and click Replace all."
+  - question: "How do I transcribe a YouTube video to text free if it has no captions?"
+    answer: "Caption-based tools, YouTube's panel included, can't help because there is no text to copy. Run the audio through speech recognition instead: OpenAI's Whisper is free on your own computer, and TurboScribe's free plan transcribes 3 files a day up to 30 minutes each (verified December 2026). Both can give you plain text without timestamps."
 ---
 
-Sometimes you want the words from a YouTube video, not a list of timestamps. YouTube's own transcript panel stamps a time on every single line, which is great for jumping around the video but terrible when you actually want to **read, quote, or reuse the text**. Here's how to get a **YouTube transcript without timestamps** — clean, plain text — in seconds, free.
+**To download a YouTube transcript without timestamps, paste the video link into [YTTranscript](https://yttranscript.app), switch timestamps off, and download the clean text as TXT, DOCX or PDF.** The free tier covers 1 transcript a day without an account and 2 a day with a free account, which you need to copy or download. If you only need to copy a passage once, YouTube's own panel can hide timestamps on a computer (three-dot menu, then **Toggle timestamps**), but it has no download button and the YouTube phone app can't copy the whole transcript.
 
-## Why You'd Want a Transcript Without Timestamps
+*Last updated: December 7, 2026. YouTube transcript panel, Word, Google Docs and yt-dlp steps verified December 2026.*
 
-Timestamps are clutter when your goal is the content itself. A **clean transcript** is what you want when you're:
+Timestamps help you jump around a video. They get in the way when you want to read the words, quote them in a paper or memo, or paste them into ChatGPT or Copilot. Here's every way to get plain text, and where each one stops.
 
-- Pasting the text into **ChatGPT or Claude** for a summary (timestamps waste tokens and confuse the model)
-- Turning a video into a **blog post**, newsletter, or script
-- **Quoting** a passage in an article or essay
-- Reading along or studying without timecodes breaking every line
+## Every way to get a transcript without timestamps (compared)
 
-In all these cases, the time markers add noise and force you to clean up before you can use the text.
+| Method | Price | Free tier / limits | Account needed | Extension needed | Download file? | What you get |
+|---|---|---|---|---|---|---|
+| **YTTranscript** | Free tier; credit packs for heavier use | 1 transcript/day, 2 with a free account | Free account to copy or download | No | Yes | Clean paragraphs; TXT, DOCX, PDF; timestamps on/off |
+| **YouTube transcript panel** (computer browser) | Free | Any video with captions | No | No | No | Copy by drag-selecting; short caption lines after Toggle timestamps |
+| **YouTube app** (iPhone, Android) | Free | View only | No | No | No | No button to copy or download the whole transcript |
+| **Word or Google Docs find and replace** | Included with Word; Google Docs is free | Cleans text you already have | Word license, or a free Google account for Docs | No | n/a | Same text, timestamps deleted |
+| **ChatGPT, Claude or Copilot** | Free plans available | Very long transcripts may not fit in one message | Usually | No | n/a | Paragraphs, but check nothing was reworded |
+| **yt-dlp** (command line) | Free, open source | No sign-up; you install it | No | No | Yes | SRT, VTT, ASS or LRC subtitle files, all still timed |
 
-## The Fastest Way: Get Clean Text in One Click
+*Verified December 2026 against YouTube's current desktop transcript panel, Google's Docs help page, and the yt-dlp documentation. Caption-based methods only work when the video has captions; see [what to do when a YouTube video has no transcript](/youtube-video-no-transcript).*
 
-The simplest method is to use a tool that outputs clean text by default. Open [YTTranscript](https://yttranscript.app), paste the video URL, and you'll get the full transcript as readable paragraphs — **no timestamps to strip out**. Copy it, or download it as TXT, DOCX, or PDF with a free account. No extension, and it works on mobile.
+## Method 1: Download clean text with YTTranscript (fastest)
 
-This is the whole point of a dedicated tool versus YouTube's panel: you get usable text instead of a timestamped list. If you're new to it, the [guide to getting a YouTube transcript](/how-to-get-a-youtube-transcript) walks through the basics, and the [copy a YouTube transcript guide](/how-to-copy-youtube-transcript) covers copying cleanly.
+1. Copy the video's URL from your browser, or tap **Share → Copy link** in the YouTube app.
+2. Paste it into [YTTranscript](https://yttranscript.app) and click **Get Transcript Now**.
+3. Switch timestamps **off**. The transcript turns into readable paragraphs.
+4. Sign in with a free account, then click **Copy**, or download it as **TXT**, **DOCX** or **PDF**.
 
-## Already Have a Transcript With Timestamps? Remove Them
-
-If you've already pulled a transcript that has timecodes (for example, from YouTube's panel), here are two fast ways to strip them.
-
-**Option A — Ask an AI to clean it.** Paste the timestamped text into **ChatGPT** or **Claude** with a prompt like:
-
-> "Remove all timestamps from this transcript and return it as clean paragraphs, keeping every word of the original."
-
-**Option B — Find-and-replace.** In any text editor that supports regular expressions, replace the timestamp pattern (e.g. `\d{1,2}:\d{2}`) with nothing. The timecodes vanish and the words remain.
+There's no extension to install, and it works the same in a phone browser. The DOCX opens straight in Word, which is the quickest route if the text is headed into a report or a class assignment; see [YouTube transcript to Word](/youtube-transcript-to-word) or [to Google Docs](/youtube-transcript-to-google-docs).
 
 <div class="cta-box">
-  <strong>Try it free:</strong> Skip the cleanup entirely — get a clean, timestamp-free YouTube transcript in seconds. No extension; 1 free a day, or 2 with a free account. <a href="https://yttranscript.app">→ Try YTTranscript.app</a>
+  <strong>Try it free:</strong> Paste a YouTube link, turn timestamps off and download clean text as TXT, DOCX or PDF. No extension; 1 free transcript a day, or 2 with a free account. <a href="https://yttranscript.app">→ Try YTTranscript.app</a>
 </div>
 
-## With Timestamps vs Without: Which Do You Need?
+## Method 2: Hide timestamps in YouTube's own panel (desktop only)
 
-| Your goal | Best choice |
-|---|---|
-| Summarize with ChatGPT/Claude | **Without timestamps** (cleaner input) |
-| Write a blog post or script | **Without timestamps** |
-| Quote a passage in an essay | **Without timestamps** |
-| Jump to exact moments in the video | With timestamps |
-| Create subtitles (SRT/VTT) | With timestamps |
-| Cite a specific moment academically | With timestamps |
+YouTube's built-in transcript is free and needs no account. On a Mac or PC:
 
-If you *do* need the timecodes for navigation or captioning, see our guide on getting a [YouTube transcript with timestamps](/youtube-transcript-with-timestamps) — it's the same tool, just the other output mode.
+1. Open the video in Chrome, Edge, Safari or Firefox and expand the description (**...more**).
+2. Click **Show transcript**. The panel opens beside the video.
+3. Click the three-dot menu at the top of the panel and choose **Toggle timestamps**.
+4. Click at the start of the first line and drag to the end, then press **Ctrl+C** (**Cmd+C** on a Mac).
 
-## Where Clean, Timestamp-Free Transcripts Shine
+Two catches. The copied text arrives as short caption fragments, one per line, so you'll still need to join them into sentences. And there's no download button, so on a one-hour lecture or a three-hour hearing, the drag-select is slow. On a phone, the YouTube app shows the transcript but has no way to copy all of it.
 
-Once you have plain text, it's instantly reusable. Drop it into [ChatGPT](/youtube-transcript-for-chatgpt) for a summary, paste it into a doc, or repurpose it into other formats. Clean text travels everywhere without reformatting — that's why **without timestamps** is the default most people actually want.
+## Method 3: Remove timestamps from a transcript you already have
 
-The takeaway: don't fight YouTube's timestamped panel. Pull the transcript with a tool that gives you clean text from the start, and you'll spend your time using the words instead of deleting timecodes.
+If the timestamps are already in a document, delete them with a pattern search.
+
+**Microsoft Word:** Open **Find and Replace** (Ctrl+H on Windows), click **More**, and tick **Use wildcards**. Search for `[0-9]{1,2}:[0-9]{2}:[0-9]{2}`, leave **Replace with** empty and click **Replace All**. Then do the same for `[0-9]{1,2}:[0-9]{2}`. Run the longer pattern first so hour-long videos don't leave stray digits behind.
+
+**Google Docs:** Open **Edit → Find and replace**, tick **Match using regular expressions**, search for `\d{1,2}:\d{2}(:\d{2})?`, leave the replacement empty and click **Replace all**.
+
+Both patterns also delete times a speaker says out loud, such as "the meeting starts at 9:30", so skim the result.
+
+**An AI assistant:** Paste the text into ChatGPT, Claude or Copilot with: *"Remove all timestamps. Don't change, summarize or drop any words."* It's quick, but assistants sometimes tidy wording or cut a long transcript short, so compare a few passages against the original before you quote from it.
+
+**yt-dlp:** Developers can pull captions with `yt-dlp --skip-download --write-auto-subs --sub-langs en --convert-subs srt <URL>`. It can only convert to SRT, VTT, ASS or LRC, all of which keep timing, so you'll still need a script to strip them. For a handful of videos, Method 1 is faster.
+
+## When to keep the timestamps
+
+Clean text is right for reading, summarizing and repurposing. Keep timestamps when:
+
+- **You're quoting a speaker.** Find the moment, then check the wording against the audio. Auto-captions often mangle names and numbers.
+- **You're citing the video in a paper.** APA 7 uses the timestamp where you'd give a page number for a direct quote, e.g. (Smith, 2024, 12:41). More in [how to cite a YouTube video](/how-to-cite-a-youtube-video).
+- **You need to search the transcript and jump back to the moment.** See [how to search a YouTube transcript](/how-to-search-a-youtube-transcript).
+- **You're making subtitles.** That needs a timed SRT or VTT file; see [YouTube transcripts with timestamps](/youtube-transcript-with-timestamps).
+
+A good habit is to download two copies: one clean for writing, one timestamped for checking quotes.
+
+## Verdict
+
+- **If you want a file with no timestamps** (TXT, DOCX or PDF), use **YTTranscript**, because it has an on/off switch and exports all three, with no extension.
+- **If you need one short passage, once, on a computer**, use **YouTube's panel with Toggle timestamps**. It's free, needs no account, and beats any tool for a quick grab.
+- **If the transcript is already in Word or Google Docs**, use **find and replace** with the patterns above. It's instant and doesn't risk an AI rewording anything.
+- **If you're processing hundreds of videos in a script**, use **yt-dlp** plus a small cleanup step.
+- **If the video has no captions**, none of these will work. Use speech recognition such as Whisper (free, on your own computer) instead.
+
+Comparing more tools? See our [best YouTube transcript tools for 2026](/best-youtube-transcript-tools-2026).
 
 ## Frequently Asked Questions
 
-**How do I get a YouTube transcript without timestamps?**
-Use YTTranscript to pull the transcript, then copy or download the plain-text version — it gives you clean paragraphs with no timestamps. If a transcript already has timestamps, you can strip them with a quick find-and-replace or by pasting into an AI tool.
+**How do I download a YouTube transcript without timestamps?**
+Paste the video link into YTTranscript.app, switch timestamps off, sign in with a free account and download the clean text as TXT, DOCX or PDF. The free tier covers 1 transcript a day without an account and 2 a day with a free account. YouTube's own transcript panel can hide timestamps on desktop, but it has no download button.
 
-**Why does the YouTube transcript panel show timestamps?**
-YouTube's built-in transcript panel attaches a timestamp to every line so you can jump to that moment. That's useful for navigation but messy when you want readable text, which is why a dedicated tool that outputs clean prose is easier to work with.
+**Can I copy a YouTube transcript without timestamps from YouTube itself?**
+Yes, on a computer. Open the video in a browser, click Show transcript under the description, open the three-dot menu at the top of the transcript panel and choose Toggle timestamps, then drag to select the text and copy it. The text comes out as short caption lines, and the YouTube phone app has no copy-all button.
 
-**Can I remove timestamps from a transcript I already have?**
-Yes. Paste it into ChatGPT or Claude and ask it to remove the timestamps, or use find-and-replace with a simple pattern in any text editor. Both take under a minute.
+**What's the best free YouTube transcriber for clean text without timestamps?**
+For a video with captions, a caption-based tool such as YTTranscript, because it returns the whole transcript in seconds with a timestamps on/off switch and TXT, DOCX and PDF downloads (1 free a day, 2 with a free account). For a single short passage, YouTube's desktop transcript panel with Toggle timestamps is free and needs no account.
 
-**Is getting a clean transcript free?**
-Yes. YTTranscript's free tier needs no extension and covers 1 transcript a day without an account (2 with a free account). With a free account you can copy the timestamp-free text or download it as TXT, DOCX, or PDF.
+**How do I remove timestamps from a YouTube transcript in Word or Google Docs?**
+In Word, open Find and Replace, click More, tick Use wildcards, search for `[0-9]{1,2}:[0-9]{2}:[0-9]{2}` and replace with nothing, then repeat with `[0-9]{1,2}:[0-9]{2}`. In Google Docs, open Edit > Find and replace, tick Match using regular expressions, search for `\d{1,2}:\d{2}(:\d{2})?` and click Replace all.
 
-**Do I need timestamps for ChatGPT or a blog post?**
-No. For summaries, blog drafts, and quoting, clean text without timestamps is better — timestamps just add noise. Keep timestamps only when you need to reference exact moments in the video.
+**How do I transcribe a YouTube video to text free if it has no captions?**
+Caption-based tools, YouTube's panel included, can't help because there is no text to copy. Run the audio through speech recognition instead: OpenAI's Whisper is free on your own computer, and TurboScribe's free plan transcribes 3 files a day up to 30 minutes each (verified December 2026). Both can give you plain text without timestamps.
 
-**[→ Get a clean, timestamp-free YouTube transcript free with YTTranscript.app](https://yttranscript.app)**
+**[→ Download a clean, timestamp-free YouTube transcript with YTTranscript.app](https://yttranscript.app)**

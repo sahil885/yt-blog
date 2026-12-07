@@ -109,6 +109,7 @@ If you've been a guest on another podcast that uploaded to YouTube, grab the tra
 
 ## Related Guides
 
+- [How to Get a Podcast Transcript (Apple, Spotify, YouTube)](/how-to-get-a-podcast-transcript): what listeners can copy from each app
 - [YouTube Video to Blog Post](/youtube-video-to-blog-post)
 - [YouTube Transcript with ChatGPT](/youtube-transcript-for-chatgpt)
 - [How to Download a YouTube Transcript](/how-to-download-youtube-transcript)
