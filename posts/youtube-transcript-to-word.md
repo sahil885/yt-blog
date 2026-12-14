@@ -81,6 +81,8 @@ This is free and needs no account, but it's slow for long videos, and the text a
 
 **Long videos.** Word handles a 3-hour transcript (30,000+ words) fine. See [how to transcribe a long YouTube video](/how-to-transcribe-a-long-youtube-video) for splitting it into sections.
 
+**Need slides, not a document?** A DOCX transcript with headings is exactly what Copilot in PowerPoint can build a deck from. See [how to turn a YouTube video into PowerPoint or Google Slides](/youtube-video-to-powerpoint).
+
 ## Why not ask ChatGPT for the Word file?
 
 In our November 2026 test, ChatGPT summarized a pasted YouTube link but refused to give the full word-for-word transcript, citing copyright, so it can't give you a DOCX of it either. Get the transcript first, then use ChatGPT on the text if you want a summary ([what ChatGPT can and can't do with YouTube](/youtube-transcript-for-chatgpt)).
